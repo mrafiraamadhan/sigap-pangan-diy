@@ -1,5 +1,5 @@
 {
- "dibuat_utc": "2026-12-03T07:03:44.804737+00:00",
+ "dibuat_utc": "2026-12-03T22:09:31.428935+00:00",
  "sumber": {
   "hujan": "Open-Meteo Historical Weather API (reanalisis ERA5/ERA5-Land ECMWF), rata-rata 5 titik kab/kota DIY",
   "oni": "NOAA CPC Oceanic Nino Index",
@@ -359,8 +359,8 @@
     "mm": 86.7,
     "normal": 168.1,
     "anomali_pct": -48,
-    "oni": null,
-    "status": null
+    "oni": 2.73,
+    "status": "El Nino sangat kuat"
    },
    {
     "ym": "2026-11",
