@@ -1383,6 +1383,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Bawang Merah,1,V,23500.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,23500.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Bawang Merah,1,V,23500.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,23500.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Bawang Merah,1,V,23500.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,23500.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Bawang Merah,1,V,23500.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,23500.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Bawang Merah Ukuran Sedang,2,1,20150.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Bawang Merah Ukuran Sedang,2,1,20150.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Bawang Merah Ukuran Sedang,2,1,20150.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -2767,6 +2768,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Bawang Merah Ukuran Sedang,2,1,23500.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,23500.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Bawang Merah Ukuran Sedang,2,1,23500.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,23500.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Bawang Merah Ukuran Sedang,2,1,23500.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,23500.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Bawang Merah Ukuran Sedang,2,1,23500.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,23500.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Beras,1,I,8550.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Beras,1,I,8550.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Beras,1,I,8550.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -4151,6 +4153,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Beras,1,I,14650.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,14650.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Beras,1,I,14650.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,14650.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Beras,1,I,14650.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,14650.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Beras,1,I,14650.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,14650.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Beras Kualitas Bawah I,2,1,7000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Beras Kualitas Bawah I,2,1,7000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Beras Kualitas Bawah I,2,1,7000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -5535,6 +5538,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Beras Kualitas Bawah I,2,1,13450.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,13450.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Beras Kualitas Bawah I,2,1,13450.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,13450.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Beras Kualitas Bawah I,2,1,13450.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,13450.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Beras Kualitas Bawah I,2,1,13450.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,13450.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Beras Kualitas Medium I,2,2,8650.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Beras Kualitas Medium I,2,2,8650.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Beras Kualitas Medium I,2,2,8650.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -6919,6 +6923,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Beras Kualitas Medium I,2,2,14000.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,14000.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Beras Kualitas Medium I,2,2,14000.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,14000.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Beras Kualitas Medium I,2,2,14000.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,14000.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Beras Kualitas Medium I,2,2,14000.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,14000.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Beras Kualitas Super I,2,3,10050.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Beras Kualitas Super I,2,3,10050.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Beras Kualitas Super I,2,3,10050.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -8303,6 +8308,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Beras Kualitas Super I,2,3,16500.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,16500.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Beras Kualitas Super I,2,3,16500.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,16500.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Beras Kualitas Super I,2,3,16500.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,16500.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Beras Kualitas Super I,2,3,16500.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,16500.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Cabai Merah,1,VI,9250.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Cabai Merah,1,VI,9250.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Cabai Merah,1,VI,9250.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -9687,6 +9693,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Cabai Merah,1,VI,46700.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,46700.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Cabai Merah,1,VI,46700.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,46700.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Cabai Merah,1,VI,46700.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,46700.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Cabai Merah,1,VI,46700.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,46700.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Cabai Merah Besar,2,1,9850.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Cabai Merah Besar,2,1,9850.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Cabai Merah Besar,2,1,9850.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -11071,6 +11078,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Cabai Merah Besar,2,1,48350.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,48350.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Cabai Merah Besar,2,1,48350.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,48350.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Cabai Merah Besar,2,1,48350.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,48350.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Cabai Merah Besar,2,1,48350.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,48350.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Cabai Merah Keriting ,2,2,8650.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Cabai Merah Keriting ,2,2,8650.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Cabai Merah Keriting ,2,2,8650.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -12455,6 +12463,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Cabai Merah Keriting ,2,2,45000.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,45000.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Cabai Merah Keriting ,2,2,45000.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,45000.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Cabai Merah Keriting ,2,2,45000.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,45000.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Cabai Merah Keriting ,2,2,45000.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,45000.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Cabai Rawit,1,VII,10450.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Cabai Rawit,1,VII,10450.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Cabai Rawit,1,VII,10450.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -13839,6 +13848,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Cabai Rawit,1,VII,50350.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,50350.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Cabai Rawit,1,VII,50350.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,50350.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Cabai Rawit,1,VII,50350.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,50350.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Cabai Rawit,1,VII,50350.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,50350.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Cabai Rawit Hijau,2,1,10350.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Cabai Rawit Hijau,2,1,10350.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Cabai Rawit Hijau,2,1,10350.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -15223,6 +15233,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Cabai Rawit Hijau,2,1,44000.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,44000.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Cabai Rawit Hijau,2,1,44000.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,44000.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Cabai Rawit Hijau,2,1,44000.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,44000.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Cabai Rawit Hijau,2,1,44000.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,44000.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Cabai Rawit Merah,2,2,10500.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Cabai Rawit Merah,2,2,10500.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Cabai Rawit Merah,2,2,10500.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -16607,6 +16618,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Cabai Rawit Merah,2,2,56650.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,56650.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Cabai Rawit Merah,2,2,56650.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,56650.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Cabai Rawit Merah,2,2,56650.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,56650.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Cabai Rawit Merah,2,2,56650.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,56650.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Daging Ayam,1,II,21000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Daging Ayam,1,II,21000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Daging Ayam,1,II,21000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -17991,6 +18003,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Daging Ayam,1,II,23350.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,23350.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Daging Ayam,1,II,23350.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,23350.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Daging Ayam,1,II,23350.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,23350.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Daging Ayam,1,II,23350.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,23350.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Daging Ayam Ras Segar,2,1,21000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Daging Ayam Ras Segar,2,1,21000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Daging Ayam Ras Segar,2,1,21000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -19375,6 +19388,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Daging Ayam Ras Segar,2,1,23350.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,23350.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Daging Ayam Ras Segar,2,1,23350.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,23350.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Daging Ayam Ras Segar,2,1,23350.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,23350.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Daging Ayam Ras Segar,2,1,23350.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,23350.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Daging Sapi,1,III,105000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Daging Sapi,1,III,105000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Daging Sapi,1,III,105000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -20759,6 +20773,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Daging Sapi,1,III,140000.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,140000.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Daging Sapi,1,III,140000.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,140000.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Daging Sapi,1,III,140000.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,140000.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Daging Sapi,1,III,140000.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,140000.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Daging Sapi Kualitas 1,2,1,105000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Daging Sapi Kualitas 1,2,1,105000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Daging Sapi Kualitas 1,2,1,105000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -22143,6 +22158,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Daging Sapi Kualitas 1,2,1,140000.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,140000.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Daging Sapi Kualitas 1,2,1,140000.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,140000.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Daging Sapi Kualitas 1,2,1,140000.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,140000.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Daging Sapi Kualitas 1,2,1,140000.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,140000.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Gula Pasir,1,VIII,10300.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Gula Pasir,1,VIII,10300.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Gula Pasir,1,VIII,10300.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -23527,6 +23543,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Gula Pasir,1,VIII,17000.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,17000.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Gula Pasir,1,VIII,17000.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,17000.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Gula Pasir,1,VIII,17000.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,17000.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Gula Pasir,1,VIII,17000.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,17000.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Gula Pasir Kualitas Premium,2,1,10300.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Gula Pasir Kualitas Premium,2,1,10300.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Gula Pasir Kualitas Premium,2,1,10300.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -24911,6 +24928,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Gula Pasir Kualitas Premium,2,1,17000.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,17000.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Gula Pasir Kualitas Premium,2,1,17000.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,17000.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Gula Pasir Kualitas Premium,2,1,17000.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,17000.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Gula Pasir Kualitas Premium,2,1,17000.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,17000.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Telur Ayam,1,IV,18000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Telur Ayam,1,IV,18000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Telur Ayam,1,IV,18000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -26295,6 +26313,7 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Telur Ayam,1,IV,21850.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,21850.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Telur Ayam,1,IV,21850.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,21850.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Telur Ayam,1,IV,21850.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,21850.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Telur Ayam,1,IV,21850.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,21850.0,0.0,,False,0.0,26.362264150943396,False,False
 2021-09-01,Telur Ayam Ras Segar,2,1,18000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-02,Telur Ayam Ras Segar,2,1,18000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
 2021-09-03,Telur Ayam Ras Segar,2,1,18000.0,DI Yogyakarta,2026-08-31T13:28:06.761327+00:00,DI Yogyakarta,,,,False,,,,False
@@ -27679,3 +27698,4 @@ tanggal,komoditas,level,no_urut,harga,provinsi,diambil_pada_utc,kabupaten_kota,r
 2026-12-18,Telur Ayam Ras Segar,2,1,21850.0,DI Yogyakarta,2026-12-18T02:06:30.321466+00:00,DI Yogyakarta,21850.0,0.0,,False,59.36,26.213888888888892,True,False
 2026-12-21,Telur Ayam Ras Segar,2,1,21850.0,DI Yogyakarta,2026-12-21T10:16:07.481350+00:00,DI Yogyakarta,21850.0,0.0,,False,0.0,25.8624686716792,False,False
 2026-12-22,Telur Ayam Ras Segar,2,1,21850.0,DI Yogyakarta,2026-12-22T03:50:04.460079+00:00,DI Yogyakarta,21850.0,0.0,,False,0.0,25.915789473684207,False,False
+2026-12-23,Telur Ayam Ras Segar,2,1,21850.0,DI Yogyakarta,2026-12-23T03:15:19.579909+00:00,DI Yogyakarta,21850.0,0.0,,False,0.0,26.362264150943396,False,False
