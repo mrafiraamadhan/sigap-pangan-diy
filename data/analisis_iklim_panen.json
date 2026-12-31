@@ -1,5 +1,5 @@
 {
- "dibuat_utc": "2026-12-30T14:07:33.952975+00:00",
+ "dibuat_utc": "2026-12-31T03:42:20.287253+00:00",
  "sumber": {
   "hujan": "Open-Meteo Historical Weather API (reanalisis ERA5/ERA5-Land ECMWF), rata-rata 5 titik kab/kota DIY",
   "oni": "NOAA CPC Oceanic Nino Index",
@@ -82,14 +82,6 @@
    }
   ],
   "seri": [
-   {
-    "ym": "2023-12",
-    "mm": 160.0,
-    "normal": 358.2,
-    "anomali_pct": -55,
-    "oni": 1.99,
-    "status": "El Nino kuat"
-   },
    {
     "ym": "2024-01",
     "mm": 412.0,
@@ -369,71 +361,50 @@
     "anomali_pct": -12,
     "oni": null,
     "status": null
+   },
+   {
+    "ym": "2026-12",
+    "mm": 297.3,
+    "normal": 358.2,
+    "anomali_pct": -17,
+    "oni": null,
+    "status": null
    }
   ],
   "terakhir": {
-   "ym": "2026-11",
-   "mm": 292.5,
-   "normal": 331.0,
-   "anomali_pct": -12
+   "ym": "2026-12",
+   "mm": 297.3,
+   "normal": 358.2,
+   "anomali_pct": -17
   },
   "per_kab_terakhir": [
    {
     "kab": "Bantul",
-    "mm": 262.6,
-    "normal": 348.8
+    "mm": 294.8,
+    "normal": 369.6
    },
    {
     "kab": "Gunungkidul",
-    "mm": 210.2,
-    "normal": 207.7
+    "mm": 257.0,
+    "normal": 307.5
    },
    {
     "kab": "Kota Yogyakarta",
-    "mm": 245.9,
-    "normal": 358.9
+    "mm": 266.8,
+    "normal": 368.8
    },
    {
     "kab": "Kulon Progo",
-    "mm": 373.6,
-    "normal": 366.0
+    "mm": 371.5,
+    "normal": 369.3
    },
    {
     "kab": "Sleman",
-    "mm": 370.0,
-    "normal": 373.7
+    "mm": 296.3,
+    "normal": 375.9
    }
   ],
-  "kemarau_berjalan": {
-   "bulan": "Jun-Nov 2026",
-   "mm": 471.0,
-   "normal": 748.0,
-   "anomali_pct": -37,
-   "peringkat_terkering": 10,
-   "n_tahun": 36,
-   "terkering": [
-    {
-     "tahun": 2019,
-     "mm": 200.0
-    },
-    {
-     "tahun": 2006,
-     "mm": 208.0
-    },
-    {
-     "tahun": 1997,
-     "mm": 215.0
-    },
-    {
-     "tahun": 2002,
-     "mm": 272.0
-    },
-    {
-     "tahun": 1994,
-     "mm": 290.0
-    }
-   ]
-  }
+  "kemarau_berjalan": null
  },
  "oni_vs_hujan": {
   "periode": "1991-2025",
@@ -1116,5 +1087,5 @@
    }
   ]
  },
- "ringkasan_teks": "Hujan Nov 2026 di DIY rata-rata 292 mm, 12% lebih sedikit dari normalnya (331 mm). Kemarau tahun ini (Jun-Nov 2026) baru 471 mm, 37% di bawah normal (748 mm), peringkat ke-10 terkering dari 36 tahun sejak 1991. Dalam 35 tahun (1991-2025), makin tinggi ONI Agustus-Oktober, makin sedikit hujan Juni-November di DIY (r = -0.70, hubungan kuat, signifikan). Pada tahun El Niño, hujan Juni-November rata-rata 401 mm dibanding 1110 mm pada tahun La Niña dan 833 mm pada tahun netral. Musim hujan (bulan pertama >= 150 mm) rata-rata datang pada bulan ke-11.2 saat El Niño dan ke-9.9 saat La Niña (9 = September, 10 = Oktober, 11 = November); El Niño menunda hujan sekitar 1.3 bulan. Pada data SIMOTANDI (31 bulan), luas panen bergerak searah dengan hujan 1 bulan sebelumnya (r = +0.64): panen raya DIY jatuh di tengah musim hujan (Februari-Maret), sehingga keduanya naik-turun bersama. Jeda tanam-ke-panen 3-4 bulan tidak tampak sebagai korelasi karena sawah irigasi DIY tetap ditanami di musim kemarau. Deretnya masih pendek, jadi ini gambaran irama musiman, bukan bukti sebab-akibat. Pengaruh langsung El Niño ke luas panen belum terdeteksi pada 31 bulan data (r terbesar +0.13); deret SIMOTANDI baru memuat satu siklus El Niño, jadi jalur yang terbaca adalah El Niño -> hujan, dan hujan -> panen."
+ "ringkasan_teks": "Hujan Des 2026 di DIY rata-rata 297 mm, 17% lebih sedikit dari normalnya (358 mm). Dalam 35 tahun (1991-2025), makin tinggi ONI Agustus-Oktober, makin sedikit hujan Juni-November di DIY (r = -0.70, hubungan kuat, signifikan). Pada tahun El Niño, hujan Juni-November rata-rata 401 mm dibanding 1110 mm pada tahun La Niña dan 833 mm pada tahun netral. Musim hujan (bulan pertama >= 150 mm) rata-rata datang pada bulan ke-11.2 saat El Niño dan ke-9.9 saat La Niña (9 = September, 10 = Oktober, 11 = November); El Niño menunda hujan sekitar 1.3 bulan. Pada data SIMOTANDI (31 bulan), luas panen bergerak searah dengan hujan 1 bulan sebelumnya (r = +0.64): panen raya DIY jatuh di tengah musim hujan (Februari-Maret), sehingga keduanya naik-turun bersama. Jeda tanam-ke-panen 3-4 bulan tidak tampak sebagai korelasi karena sawah irigasi DIY tetap ditanami di musim kemarau. Deretnya masih pendek, jadi ini gambaran irama musiman, bukan bukti sebab-akibat. Pengaruh langsung El Niño ke luas panen belum terdeteksi pada 31 bulan data (r terbesar +0.13); deret SIMOTANDI baru memuat satu siklus El Niño, jadi jalur yang terbaca adalah El Niño -> hujan, dan hujan -> panen."
 }
